@@ -1,7 +1,7 @@
 {
   "note": "Actual released EXE Qt UI. Current public SAKURA catalogue and public channel images, fetched without cookies. Jobs, progress, saved badges, new-video counts, live recording, space estimates, tools, update and age states are fictional examples. No media downloaded or broadcast recorded. Account names and avatar are fictional; no cookie import, authentication or account network requests. Other screens show the not-connected account state.",
-  "app_version": "1.0.9",
-  "captured_at": "2026-11-08",
+  "app_version": "1.0.11",
+  "captured_at": "2026-12-04",
   "catalogue": {
     "channel_id": "97d97be401f6edc3b0ac6459bd498941",
     "sort": "LATEST",
@@ -78,25 +78,25 @@
   },
   "screenshots": {
     "app-download.png": [
-      "https://chzzk.naver.com/video/15956566",
       "https://chzzk.naver.com/video/16020347",
-      "https://chzzk.naver.com/video/16068305"
+      "https://chzzk.naver.com/video/16068305",
+      "https://chzzk.naver.com/video/16353559"
     ],
     "app-input.png": [
-      "https://chzzk.naver.com/video/16020347",
       "https://chzzk.naver.com/video/16068305",
-      "https://chzzk.naver.com/video/15956566"
+      "https://chzzk.naver.com/video/16353559",
+      "https://chzzk.naver.com/video/16020347"
     ],
     "app-multi.png": [
-      "https://chzzk.naver.com/video/16068305",
+      "https://chzzk.naver.com/video/16353559",
       "https://www.youtube.com/shorts/영상ID",
       "https://tver.jp/episodes/epgug2x569"
     ],
     "app-history.png": [
-      "https://chzzk.naver.com/video/15738571",
       "https://chzzk.naver.com/video/15956566",
       "https://chzzk.naver.com/video/16020347",
-      "https://chzzk.naver.com/video/16068305"
+      "https://chzzk.naver.com/video/16068305",
+      "https://chzzk.naver.com/video/16353559"
     ],
     "app-favorites.png": [
       "https://chzzk.naver.com/7ce8032370ac5121dcabce7bad375ced/videos",
@@ -108,12 +108,12 @@
     ],
     "app-channel.png": [
       "https://chzzk.naver.com/97d97be401f6edc3b0ac6459bd498941/videos",
+      "https://chzzk.naver.com/video/16353559",
       "https://chzzk.naver.com/video/16068305",
       "https://chzzk.naver.com/video/16020347",
       "https://chzzk.naver.com/video/15956566",
       "https://chzzk.naver.com/video/15738571",
-      "https://chzzk.naver.com/video/15474788",
-      "https://chzzk.naver.com/video/15063133"
+      "https://chzzk.naver.com/video/15474788"
     ],
     "app-channel-age.png": [
       "Fictional age/public examples; no authentication or download"
