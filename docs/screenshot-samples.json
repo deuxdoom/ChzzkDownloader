@@ -1,7 +1,7 @@
 {
   "note": "Actual released EXE Qt UI. Current public SAKURA catalogue and public channel images, fetched without cookies. Jobs, progress, saved badges, new-video counts, live recording, space estimates, tools, update and age states are fictional examples. No media downloaded or broadcast recorded. Account names and avatar are fictional; no cookie import, authentication or account network requests. Other screens show the not-connected account state.",
-  "app_version": "1.0.11",
-  "captured_at": "2026-12-04",
+  "app_version": "1.0.12",
+  "captured_at": "2026-12-22",
   "catalogue": {
     "channel_id": "97d97be401f6edc3b0ac6459bd498941",
     "sort": "LATEST",
@@ -25,7 +25,7 @@
     ],
     "app-multi.png": [
       960,
-      662
+      731
     ],
     "app-quality.png": [
       1908,
@@ -152,8 +152,8 @@
       "box": [
         360,
         545,
-        1008,
-        280
+        1508,
+        302
       ]
     },
     "feature-watch.png": {
@@ -198,7 +198,7 @@
         360,
         226,
         1500,
-        534
+        600
       ]
     },
     "feature-update.png": {
