@@ -196,6 +196,9 @@
 
 - **버그 제보 및 기능 제안:** [GitHub Issues](https://github.com/deuxdoom/ChzzkDownloader/issues)
 - **버전별 변경 내용:** [변경 기록](CHANGELOG.md) · [전체 릴리스](https://github.com/deuxdoom/ChzzkDownloader/releases)
+- **개발자 후원:** 프로그램이 도움이 되었다면 개발자에게 커피 한 잔을 보내 주세요. 보내 주신 후원은 업데이트를 이어 가는 데 큰 힘이 됩니다.
+
+<a href="https://litt.ly/deuxdoom"><img src="https://img.shields.io/badge/%ED%9B%84%EC%9B%90%ED%95%98%EA%B8%B0-%EA%B0%9C%EB%B0%9C%EC%9E%90%EC%97%90%EA%B2%8C%20%EC%BB%A4%ED%94%BC%20%ED%95%9C%20%EC%9E%94-0e6b4c?style=for-the-badge&labelColor=2f353a&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNy41IDIuOGMtLjkuOS45IDEuNyAwIDIuN00xMC41IDIuOGMtLjkuOS45IDEuNyAwIDIuN00xMy41IDIuOGMtLjkuOS45IDEuNyAwIDIuN000IDguNWgxM1YxNGE1IDUgMCAwIDEtNSA1SDlhNSA1IDAgMCAxLTUtNXpNMTcgMTAuNWgxLjVhMi41IDIuNSAwIDAgMSAwIDVoLTEuOU0zIDIxLjVoMTUiLz48L3N2Zz4=" alt="후원하기: 개발자에게 커피 한 잔"></a>
 
 <a id="license"></a>
 

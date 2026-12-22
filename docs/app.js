@@ -67,7 +67,7 @@
     column = tile.classList.contains('wide') ? 0 : (column + 1) % 2;
   });
   document.querySelectorAll('.steps li').forEach((step, i) => { step.dataset.delay = String(i * 120); });
-  document.querySelectorAll('.hero-copy, .section-head, .tile, .extras, .steps li, .account-copy, .account-visual, .faq-group, .closing')
+  document.querySelectorAll('.hero-copy, .section-head, .tile, .extras, .steps li, .account-copy, .account-visual, .faq-group, .closing, .support')
     .forEach(element => reveal.observe(element));
   render();
 })();
